@@ -1,0 +1,78 @@
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#121212;
+color:white;
+}
+
+/* Header */
+
+header{
+background:#1f2937;
+padding:18px;
+text-align:center;
+font-size:22px;
+}
+
+/* Main container */
+
+.container{
+width:60%;
+margin:auto;
+margin-top:40px;
+background:#1e1e1e;
+padding:30px;
+border-radius:10px;
+}
+
+/* Inputs */
+
+input,select,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:none;
+background:#2c2c2c;
+color:white;
+}
+
+/* Buttons */
+
+button{
+background:#2563eb;
+color:white;
+padding:10px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+/* Admin complaint cards */
+
+.complaint{
+background:#2c2c2c;
+padding:12px;
+margin-top:10px;
+border-radius:6px;
+}
+
+#pending .complaint{
+border-left:5px solid red;
+}
+
+#processing .complaint{
+border-left:5px solid orange;
+}
+
+#resolved .complaint{
+border-left:5px solid green;
+}
+
+</style>

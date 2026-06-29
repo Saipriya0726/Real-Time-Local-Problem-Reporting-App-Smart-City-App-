@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Track Complaints</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f8edff;
+margin:0;
+}
+
+header{
+background:#333;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.container{
+width:80%;
+margin:auto;
+margin-top:30px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+th,td{
+padding:12px;
+border-bottom:1px solid #ddd;
+text-align:left;
+}
+
+th{
+background:#eee;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h2>Track Your Complaints</h2>
+</header>
+
+<div class="container">
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Problem</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+
+<tbody id="table"></tbody>
+
+</table>
+
+</div>
+
+<script>
+
+let complaints = JSON.parse(localStorage.getItem("complaints")) || []
+
+let table=document.getElementById("table")
+
+complaints.forEach(c=>{
+
+let row=`
+<tr>
+<td>${c.name}</td>
+<td>${c.problem}</td>
+<td>${c.description}</td>
+<td>${c.status}</td>
+</tr>
+`
+
+table.innerHTML+=row
+
+})
+
+</script>
+
+</body>
+</html>

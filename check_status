@@ -1,0 +1,36 @@
+<?php
+include "db_connect.php";
+
+$sql = "SELECT name, issue_type, description, status FROM complaints";
+$result = mysqli_query($conn, $sql);
+
+echo "<table border='1' style='width:80%; margin:auto; border-collapse:collapse;'>";
+echo "<tr>
+<th>Name</th>
+<th>Problem</th>
+<th>Description</th>
+<th>Status</th>
+</tr>";
+
+if(mysqli_num_rows($result) > 0){
+
+while($row = mysqli_fetch_assoc($result)){
+
+echo "<tr>";
+echo "<td>".$row['name']."</td>";
+echo "<td>".$row['issue_type']."</td>";
+echo "<td>".$row['description']."</td>";
+echo "<td>".$row['status']."</td>";
+echo "</tr>";
+
+}
+
+}
+else{
+echo "<tr><td colspan='4'>No complaints found</td></tr>";
+}
+
+echo "</table>";
+
+mysqli_close($conn);
+?>

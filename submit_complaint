@@ -1,0 +1,22 @@
+<?php
+
+include "db_connect.php";
+
+$name = $_POST['name'];
+$email = $_POST['email'];
+$phone = $_POST['phone'];
+$location = $_POST['location'];
+$issue_type = $_POST['issue_type'];
+$description = $_POST['description'];
+
+$sql = "INSERT INTO complaints (name,email,phone,location,issue_type,description,status)
+VALUES ('$name','$email','$phone','$location','$issue_type','$description','Pending')";
+
+if(mysqli_query($conn,$sql)){
+    echo "Complaint Submitted Successfully";
+}
+else{
+    echo "Error: " . mysqli_error($conn);
+}
+
+?>

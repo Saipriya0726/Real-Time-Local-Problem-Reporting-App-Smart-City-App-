@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RTRP Home</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#eef2f7;
+margin:0;
+}
+
+.header{
+background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+padding:20px;
+font-size:28px;
+}
+
+.container{
+width:450px;
+margin:60px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+button{
+width:100%;
+padding:12px;
+margin:10px 0;
+background:#203a43;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2c5364;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+Real-Time Local Problem Reporting App
+</div>
+
+<div class="container">
+
+<h2>Welcome</h2>
+
+<p>Select an option below</p>
+
+<a href="index.php">
+<button>Submit Complaint</button>
+</a>
+
+<a href="track.php">
+<button>Track Complaint</button>
+</a>
+
+<a href="login.html">
+<button>Admin Login</button>
+</a>
+
+</div>
+
+</body>
+</html>
